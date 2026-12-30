@@ -3,8 +3,9 @@
 Site da **Sushiki** (arte em mesas de sushi, São Paulo — Capital) — `sushiki.com.br`.
 Site 100% estático: sem backend, sem banco de dados e **sem nenhum secret/token**
 necessário. O formulário de cotação monta a mensagem no navegador do visitante
-para envio pelo Instagram [@sushiki.oficial](https://www.instagram.com/sushiki.oficial/)
-(o WhatsApp comercial ainda não foi confirmado — quando for, trocar os CTAs).
+para envio pelo WhatsApp (11) 99321-3636 — número pessoal do André, provisório
+(decisão de 2026-12-30; trocar pelo número comercial quando existir). Instagram
+[@sushiki.oficial](https://www.instagram.com/sushiki.oficial/) segue como canal secundário.
 
 Mesmo caminho de publicação do `familiapenha-site`: GitHub + Cloudflare Workers
 Builds, deploy automático a cada push na branch `main`.
@@ -69,6 +70,6 @@ Pull requests geram endereço de preview para revisar antes de aprovar.
 
 ## Pendências de conteúdo
 
-- WhatsApp comercial para receber cotações (hoje os CTAs apontam para o Instagram).
+- Número comercial de WhatsApp (hoje as cotações vão para o pessoal do André, (11) 99321-3636).
 - Confirmar região atendida além da Capital e política de deslocamento.
 - Depoimentos/avaliações e vídeos das festas, se houver.

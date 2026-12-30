@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="image" href="/assets/img/hero-mesa-sushi.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Sushiki","slogan":"Arte em mesas de sushi","url":"https://sushiki.com.br/","logo":"https://sushiki.com.br/assets/img/logo-sushiki.png","image":"https://sushiki.com.br/assets/img/og-sushiki.jpg","servesCuisine":"Japonesa","areaServed":{"@type":"City","name":"São Paulo"},"sameAs":["https://www.instagram.com/sushiki.oficial/"]}
+{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Sushiki","slogan":"Arte em mesas de sushi","url":"https://sushiki.com.br/","logo":"https://sushiki.com.br/assets/img/logo-sushiki.png","image":"https://sushiki.com.br/assets/img/og-sushiki.jpg","servesCuisine":"Japonesa","areaServed":{"@type":"City","name":"São Paulo"},"telephone":"+55-11-99321-3636","sameAs":["https://www.instagram.com/sushiki.oficial/"]}
 </script>
 <style>
 :root{--grafite:#23272b;--grafite2:#2b2f33;--salmao:#e07b39;--salmao2:#c96428;--papel:#faf7f2;--texto:#26292c;--cinza:#5d6266;--linha:#e7dfd3;--raio:18px;--max:1160px}
@@ -171,7 +171,7 @@ dialog button{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
 
 <section id="cotacao"><div class="wrap">
 <h2>Peça sua cotação</h2>
-<p class="sub">Preencha e montamos a mensagem prontinha para você enviar pelo Instagram <a href="https://www.instagram.com/sushiki.oficial/" target="_blank" rel="noopener">@sushiki.oficial</a>.</p>
+<p class="sub">Preencha e envie pelo WhatsApp: a mensagem vai prontinha, é só apertar enviar. Se preferir, chame no Instagram <a href="https://www.instagram.com/sushiki.oficial/" target="_blank" rel="noopener">@sushiki.oficial</a>.</p>
 <form id="form-cotacao">
 <label>Seu nome<input name="nome" required autocomplete="name" placeholder="Nome"></label>
 <label>Seu WhatsApp<input name="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999"></label>
@@ -183,13 +183,13 @@ dialog button{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
 <label>Prefere receber a cotação por<select name="canal"><option>WhatsApp</option><option>Instagram</option><option>Ligação</option></select></label>
 <label class="full">Algo mais que devemos saber?<textarea name="obs" rows="3" placeholder="Horário, espaço da festa, pacote de interesse..."></textarea></label>
 <div class="full ctas" style="margin-top:4px">
-<button class="btn" type="submit">Montar mensagem de cotação</button>
+<button class="btn" type="submit">Enviar cotação pelo WhatsApp</button>
 <a class="btn btn-ghost" style="color:var(--grafite);border-color:#b9b0a0;background:#fff" href="https://www.instagram.com/sushiki.oficial/" target="_blank" rel="noopener">Chamar no Instagram</a>
 </div>
 <div class="full" id="mensagem" aria-live="polite"></div>
 <div class="full" id="acoes-mensagem" style="display:none;gap:12px;flex-wrap:wrap">
-<button class="btn" type="button" id="copiar">Copiar mensagem</button>
-<a class="btn btn-ghost" style="color:var(--grafite);border-color:#b9b0a0;background:#fff" href="https://www.instagram.com/sushiki.oficial/" target="_blank" rel="noopener">Enviar pelo Instagram</a>
+<a class="btn" id="enviar-whats" href="https://wa.me/5511993213636" target="_blank" rel="noopener">Abrir no WhatsApp</a>
+<button class="btn btn-ghost" style="color:var(--grafite);border-color:#b9b0a0;background:#fff" type="button" id="copiar">Copiar mensagem</button>
 </div>
 </form></div></section>
 
@@ -198,14 +198,14 @@ dialog button{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
 <details><summary>Quantas peças por pessoa?</summary><p>Recomendamos no mínimo 10 peças por convidado. No simulador acima você vê o pacote ideal para o tamanho da sua festa.</p></details>
 <details><summary>O que está incluso no buffet?</summary><p>Assistente de mesa, pratos, hashi, molho shoyu e tarê, peixes frescos preparados no dia e 5 horas de serviço, em bandejas ou mesa decorada conforme a contratação.</p></details>
 <details><summary>Vocês atendem onde?</summary><p>Atendemos celebrações em São Paulo — Capital. Informe o bairro/cidade na cotação que confirmamos a disponibilidade para o seu local.</p></details>
-<details><summary>Como recebo o valor?</summary><p>Peça a cotação pelo formulário ou pelo Instagram @sushiki.oficial. O valor final depende de data, local e formato e é confirmado na proposta.</p></details>
+<details><summary>Como recebo o valor?</summary><p>Peça a cotação pelo formulário (vai direto para o nosso WhatsApp) ou pelo Instagram @sushiki.oficial. O valor final depende de data, local e formato e é confirmado na proposta.</p></details>
 </div></section>
 </main>
 
 <footer><div class="wrap">
 <img src="/assets/img/logo-sushiki.png" alt="Logo Sushiki" width="64" height="64" loading="lazy">
 <div><strong style="letter-spacing:.14em;color:#fff">SUSHIKI</strong><br>Culinária Japonesa — arte em mesas de sushi<br>São Paulo — Capital</div>
-<div style="margin-left:auto"><a href="https://www.instagram.com/sushiki.oficial/" target="_blank" rel="noopener">Instagram @sushiki.oficial</a><br><a href="#cotacao">Pedir cotação</a></div>
+<div style="margin-left:auto"><a href="https://wa.me/5511993213636?text=Ol%C3%A1%2C%20Sushiki!%20Quero%20uma%20cota%C3%A7%C3%A3o%20%F0%9F%8D%A3" target="_blank" rel="noopener">WhatsApp (11) 99321-3636</a><br><a href="https://www.instagram.com/sushiki.oficial/" target="_blank" rel="noopener">Instagram @sushiki.oficial</a><br><a href="#cotacao">Pedir cotação</a></div>
 </div></footer>
 
 <dialog id="lightbox"><button aria-label="Fechar">✕</button><img alt=""></dialog>
@@ -247,7 +247,10 @@ const linhas=['Olá, Sushiki! Quero uma cotação 🍣','',
 'Local: '+(d.get('local')||'a definir'),'Formato: '+d.get('formato'),
 'Prefiro receber a cotação por: '+d.get('canal')];
 if(d.get('obs'))linhas.push('Observações: '+d.get('obs'));
-msg.textContent=linhas.join('\n');msg.style.display='block';acoes.style.display='flex';
+const texto=linhas.join('\n');msg.textContent=texto;msg.style.display='block';acoes.style.display='flex';
+const urlWhats='https://wa.me/5511993213636?text='+encodeURIComponent(texto);
+document.getElementById('enviar-whats').href=urlWhats;
+window.open(urlWhats,'_blank');
 msg.scrollIntoView({behavior:'smooth',block:'center'})});
 document.getElementById('copiar').addEventListener('click',async e=>{
 try{await navigator.clipboard.writeText(msg.textContent);e.target.textContent='Mensagem copiada ✓'}

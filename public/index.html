@@ -46,7 +46,9 @@ header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(35,39,43,.92);
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,20,22,.94) 0%,rgba(18,20,22,.82) 42%,rgba(18,20,22,.35) 72%,rgba(18,20,22,.12) 100%),linear-gradient(0deg,rgba(18,20,22,.97) 0%,rgba(18,20,22,.55) 38%,rgba(18,20,22,0) 68%)}
 .hero-in{position:relative;z-index:1;padding:150px 0 72px;max-width:720px}
 .eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:800;color:#ffb27a;text-shadow:0 2px 12px rgba(0,0,0,.8)}
-h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.04;margin:.25em 0;text-shadow:0 3px 22px rgba(0,0,0,.85)}
+h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.02;margin:.15em 0 .3em;text-transform:uppercase;letter-spacing:.01em;text-shadow:0 3px 22px rgba(0,0,0,.85)}
+h1 .h1-sub{display:block;font-size:.52em;font-weight:700;text-transform:none;letter-spacing:0;line-height:1.15;margin-top:.35em;color:#ffd9bd}
+.hero .local{margin-top:22px;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72);font-weight:600}
 .hero p{font-size:clamp(1.05rem,2.4vw,1.3rem);color:#f4f1ec;max-width:34em;text-shadow:0 2px 14px rgba(0,0,0,.9)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:24px 0 0}
@@ -106,11 +108,11 @@ dialog button{position:absolute;top:10px;right:10px;width:44px;height:44px;borde
 
 <main>
 <div class="hero"><div class="wrap hero-in">
-<p class="eyebrow">São Paulo — Capital</p>
-<h1>Arte em mesas de sushi para a sua celebração</h1>
-<p>Casamentos, 15 anos, aniversários e eventos com buffet japonês completo: peixe fresco, peças preparadas no dia e uma mesa que vira o centro da festa.</p>
+<h1>Ilha de Sushi<span class="h1-sub">para incrementar e encantar seus convidados</span></h1>
+<p>Casamentos, debutantes, aniversários, eventos corporativos… e muito mais.</p>
 <div class="ctas"><a class="btn" href="#cotacao">Pedir cotação</a><a class="btn btn-ghost" href="#galeria">Ver festas reais</a></div>
 <ul class="chips"><li>Buffet completo incluso</li><li>5 horas de serviço</li><li>Peixe fresco no dia</li></ul>
+<p class="local">São Paulo — Capital</p>
 </div></div>
 
 <section id="ocasioes"><div class="wrap">

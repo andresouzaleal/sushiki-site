@@ -27,6 +27,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FoodEstablishment","name":"Sushiki","slogan":"Arte em mesas de sushi","url":"https://sushiki.com.br/","logo":"https://sushiki.com.br/assets/img/logo-sushiki.png","image":"https://sushiki.com.br/assets/img/og-sushiki.jpg","servesCuisine":"Japonesa","areaServed":{"@type":"City","name":"São Paulo"},"telephone":"+55-11-99321-3636","sameAs":["https://www.instagram.com/sushiki.oficial/"]}
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--grafite:#23272b;--grafite2:#2b2f33;--salmao:#e07b39;--salmao2:#c96428;--papel:#faf7f2;--texto:#26292c;--cinza:#5d6266;--linha:#e7dfd3;--raio:18px;--max:1160px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -34,9 +35,9 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Ar
 img{max-width:100%;display:block}a{color:inherit}button,input,select,textarea{font:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
 header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(35,39,43,.92);backdrop-filter:blur(8px);color:#fff}
-.nav{display:flex;align-items:center;gap:14px;min-height:68px}
-.nav img{width:46px;height:46px;border-radius:50%;background:#fff}
-.brand{font-weight:800;letter-spacing:.14em}.brand small{display:block;letter-spacing:.02em;font-weight:500;color:#d8d8d8;font-size:.72rem}
+.nav{display:flex;align-items:center;gap:16px;min-height:68px}
+.nav img{width:112px;height:112px;border-radius:50%;background:#fff;border:4px solid #fff;box-shadow:0 10px 28px rgba(0,0,0,.45);margin:6px 0 -52px;flex:none}
+.brand{font-family:'Patrick Hand',cursive;font-size:2rem;line-height:1;letter-spacing:.05em;padding-top:6px}.brand small{display:block;font-family:'Caveat',cursive;letter-spacing:.02em;font-weight:600;color:#ffd9bd;font-size:1.25rem;line-height:1.05}
 .nav nav{margin-left:auto;display:flex;gap:20px;align-items:center}
 .nav nav a{text-decoration:none;font-size:.95rem;color:#eee}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;font-weight:700;background:var(--salmao);color:#fff}
@@ -96,12 +97,12 @@ dialog::backdrop{background:rgba(0,0,0,.85)}
 dialog img{max-height:88vh;margin:auto;border-radius:12px}
 dialog button{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:1.2rem;cursor:pointer}
 @media(max-width:860px){.ocasioes,.incluso,.pacotes,.passos{grid-template-columns:1fr 1fr}.galeria{grid-template-columns:1fr 1fr}.sim{grid-template-columns:1fr}.nav nav a:not(.btn){display:none}}
-@media(max-width:560px){.ocasioes,.incluso,.pacotes,.passos,.galeria,form{grid-template-columns:1fr}section{padding:56px 0}.hero-in{padding:130px 0 56px}.brand small{display:none}}
+@media(max-width:560px){.ocasioes,.incluso,.pacotes,.passos,.galeria,form{grid-template-columns:1fr}section{padding:56px 0}.hero-in{padding:150px 0 56px}.nav img{width:84px;height:84px;margin-bottom:-40px}.brand{font-size:1.55rem}.brand small{font-size:1.05rem}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-<img src="/assets/img/logo-sushiki.png" alt="Logo Sushiki" width="46" height="46">
+<img src="/assets/img/logo-sushiki.png" alt="Logo Sushiki" width="112" height="112">
 <div class="brand">SUSHIKI<small>Culinária Japonesa</small></div>
 <nav><a href="#ocasioes">Ocasiões</a><a href="#galeria">Galeria</a><a href="#pacotes">Pacotes</a><a href="#cotacao" class="btn">Pedir cotação</a></nav>
 </div></header>

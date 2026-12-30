@@ -1,0 +1,13 @@
+{
+  "name": "sushiki-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site da Sushiki — mesas de sushi para celebrações em São Paulo (sushiki.com.br)",
+  "scripts": {
+    "deploy": "cf deploy ./public",
+    "preview": "cf previews deploy ./public"
+  },
+  "devDependencies": {
+    "cf": "latest"
+  }
+}
